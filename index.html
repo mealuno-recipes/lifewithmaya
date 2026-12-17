@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lifewithmaya.com</title>
+<style>html,body{margin:0;background:#fff}</style>
+<script id="maria-links" type="application/json">{"ground-turkey-rice-bowls":"https://lifewithmaya.com/ground-turkey-rice-bowls/","homemade-crunch-wrap-supreme":"https://lifewithmaya.com/homemade-crunch-wrap-supreme/","quick-and-easy-korean-ground-beef-bowl":"https://lifewithmaya.com/quick-and-easy-korean-ground-beef-bowl/","greek-shrimp-mediterranean-bowl":"https://lifewithmaya.com/greek-shrimp-mediterranean-bowl/","slow-cooker-ranch-chicken-tacos":"https://lifewithmaya.com/slow-cooker-ranch-chicken-tacos/","oven-baked-dumplings-with-peanut-sauce":"https://lifewithmaya.com/oven-baked-dumplings-with-peanut-sauce/","perfect-pot-roast":"https://lifewithmaya.com/perfect-pot-roast/","baked-salmon-with-sweet-chili-sauce":"https://lifewithmaya.com/baked-salmon-with-sweet-chili-sauce/","easy-scalloped-potatoes":"https://lifewithmaya.com/easy-scalloped-potatoes/","simple-and-flavorful-steak-marinade":"https://lifewithmaya.com/simple-and-flavorful-steak-marinade/","ground-chicken-green-thai-curry":"https://lifewithmaya.com/ground-chicken-green-thai-curry/","crack-chicken-sliders":"https://lifewithmaya.com/crack-chicken-sliders/","the-best-beef-bowl-recipe":"https://lifewithmaya.com/the-best-beef-bowl-recipe/","slow-cooker-copycat-olive-garden-chicken-alfredo-pasta":"https://lifewithmaya.com/slow-cooker-copycat-olive-garden-chicken-alfredo-pasta/","creamiest-italian-sausage-pasta-ever":"https://lifewithmaya.com/creamiest-italian-sausage-pasta-ever/","chicken-pad-thai":"https://lifewithmaya.com/chicken-pad-thai/","homemade-spanish-rice":"https://lifewithmaya.com/homemade-spanish-rice/","crack-chicken-penne-one-pot-pasta":"https://lifewithmaya.com/crack-chicken-penne-one-pot-pasta/","lemongrass-chicken-with-thai-coconut-curry":"https://lifewithmaya.com/lemongrass-chicken-with-thai-coconut-curry/","buttery-ritz-cracker-chicken-casserole-dinner":"https://lifewithmaya.com/buttery-ritz-cracker-chicken-casserole-dinner/","vegan-thai-red-curry-ramen":"https://lifewithmaya.com/vegan-thai-red-curry-ramen/","crispy-oven-baked-beef-taquitos":"https://lifewithmaya.com/crispy-oven-baked-beef-taquitos/","loaded-baked-potato-casserole":"https://lifewithmaya.com/loaded-baked-potato-casserole/","guinness-beef-stew":"https://lifewithmaya.com/guinness-beef-stew/","buffalo-chicken-tater-tot-casserole":"https://lifewithmaya.com/buffalo-chicken-tater-tot-casserole/","easy-onion-soup-chicken-bake":"https://lifewithmaya.com/easy-onion-soup-chicken-bake/","dutch-oven-beef-stew":"https://lifewithmaya.com/dutch-oven-beef-stew/","cajun-meatball-stew":"https://lifewithmaya.com/cajun-meatball-stew/","spicy-salmon-rice-bowls":"https://lifewithmaya.com/spicy-salmon-rice-bowls/","slow-cooker-bbq-pulled-beef":"https://lifewithmaya.com/slow-cooker-bbq-pulled-beef/","crispy-coconut-crusted-tofu-bowl":"https://lifewithmaya.com/crispy-coconut-crusted-tofu-bowl/","easy-sheet-pan-garlic-parmesan-chicken":"https://lifewithmaya.com/easy-sheet-pan-garlic-parmesan-chicken/","ricotta-stuffed-shells":"https://lifewithmaya.com/ricotta-stuffed-shells/","tortellini-soup":"https://lifewithmaya.com/tortellini-soup/","easy-chicken-noodle-casserole":"https://lifewithmaya.com/easy-chicken-noodle-casserole/","greek-style-roasted-eggplant":"https://lifewithmaya.com/greek-style-roasted-eggplant/","greek-inspired-lemon-chicken-orzo-soup":"https://lifewithmaya.com/greek-inspired-lemon-chicken-orzo-soup/","maple-glazed-baked-salmon":"https://lifewithmaya.com/maple-glazed-baked-salmon/","flavor-packed-chicken-pitas":"https://lifewithmaya.com/flavor-packed-chicken-pitas/","easy-lemon-chicken-piccata":"https://lifewithmaya.com/easy-lemon-chicken-piccata/","delicious-cauliflower-soups":"https://lifewithmaya.com/delicious-cauliflower-soups/","healthy-chicken-rice-bowls":"https://lifewithmaya.com/healthy-chicken-rice-bowls/","broccoli-rice-chicken-and-cheese-casserole-2":"https://lifewithmaya.com/broccoli-rice-chicken-and-cheese-casserole-2/","easy-one-pot-dinner-ideas":"https://lifewithmaya.com/easy-one-pot-dinner-ideas/","cheddar-bay-biscuit-seafood-pot-pie":"https://lifewithmaya.com/cheddar-bay-biscuit-seafood-pot-pie/","garlic-butter-pasta-with-ground-beef":"https://lifewithmaya.com/garlic-butter-pasta-with-ground-beef/","ranch-garlic-parm-chicken-skewers":"https://lifewithmaya.com/ranch-garlic-parm-chicken-skewers/","crockpot-white-chicken-chili-easy":"https://lifewithmaya.com/crockpot-white-chicken-chili-easy/","hot-honey-salmon":"https://lifewithmaya.com/hot-honey-salmon/","green-enchilada-chicken-soup":"https://lifewithmaya.com/green-enchilada-chicken-soup/"}</script>
+<script>
+(function () {
+  var links = JSON.parse(document.getElementById("maria-links").textContent);
+  var parts = location.search.replace(/^\?/, "").split("&");
+  var slug = "";
+  try { slug = decodeURIComponent(parts.shift() || ""); } catch (e) {}
+  slug = slug.toLowerCase().replace(/\/+$/, "");
+  var to = links[slug];
+  if (!to) { document.title = "Page not found"; document.addEventListener("DOMContentLoaded", function () { document.body.textContent = "Page not found."; }); return; }
+  var extra = parts.filter(Boolean).join("&");
+  if (extra) {
+    var h = to.indexOf("#"), hash = h < 0 ? "" : to.slice(h), u = h < 0 ? to : to.slice(0, h);
+    to = u + (u.indexOf("?") < 0 ? "?" : "&") + extra + hash;
+  }
+  location.replace(to);
+})();
+</script>
+</head>
+<body>
+</body>
+</html>
